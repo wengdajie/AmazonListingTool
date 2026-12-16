@@ -6,21 +6,30 @@
 
 ## 下载
 
-[下载 Windows EXE](https://github.com/wengdajie/AmazonListingTool/releases/download/v1.3.0/AmazonListingTool.exe) · [版本发布页](https://github.com/wengdajie/AmazonListingTool/releases/tag/v1.3.0)
+[下载 Windows EXE](https://github.com/wengdajie/AmazonListingTool/releases/download/v1.4.0/AmazonListingTool.exe) · [版本发布页](https://github.com/wengdajie/AmazonListingTool/releases/tag/v1.4.0)
 
-- 版本：1.3.0，构建日期 2026-10-29。
-- 1.3.0 正式版使用原生编译的授权模块，不包含 PyArmor 试用运行时。授权验证仍需有效卡密；公开下载不等于免费或永久授权。
+- 版本：1.4.0，构建日期 2026-12-16。
+- 1.4.0 正式版使用原生编译的授权模块，不包含 PyArmor 试用运行时。授权验证仍需有效卡密；公开下载不等于免费或永久授权。
 - 适用于 Windows 桌面环境；使用内置 WebView，需要 Microsoft Edge WebView2 Runtime。
-- EXE SHA-256：`78B09075E0797A5D5952978184C2AE834E2E95372515516F215B1D916F9A7DBD`。
+- EXE SHA-256：`749877BEB647FACFD662DFEFFCFEC1C684239C2ACFC7F35C2B21FE7DA0203B5F`。
+
+## 1.4.0 更新
+
+- 左侧六步导航可以收起。按链接核对文案，导出前可直接跳转到待处理项。
+- 同一产品可以共用首个文件夹的规格。不同产品可以各自识别全图，或只识别主图。
+- 支持核对图片标注，按链接回填商品与包装的长、宽、高及重量。
+- 单个独立链接无需型号表。选择对应模式后填写卖家 SKU，再按模板补齐其余必填属性。
+
+已安装旧版的用户可以打开“设置 → 版本与更新 → 检查 GitHub 更新”。更新前请先保存工作。
 
 ## 快速开始
 
 1. 下载 `AmazonListingTool.exe`，放入可写入的本地目录，双击启动。
 2. 在激活窗口输入有效卡密，完成联网验证。
 3. 打开右上角“设置”，选择 AI 服务商，填写自己的 API Key 和模型；可测试 API 或看图能力。调用按所选服务商计费。
-4. 填写目标站点、品牌、类目和已确认的产品事实；单品可直接编辑 Listing，POD 模式先选择 SKU 图片文件夹并扫描。
-5. 上传目标站点和类目的 Amazon `.xlsm/.xlsx` 模板，点击“识别模板并替换参数列表”。
-6. 配置型号、颜色和变体主题，补齐必填参数与图片 URL，预览后导出。
+4. 填写站点、品牌、类目和已确认的商品资料。单品可多选图片生成文案，POD 模式选择包含各 SKU 子文件夹的总目录，按需选择识图方式并逐条确认。
+5. 上传目标站点和类目的 Amazon `.xlsm/.xlsx` 模板，核对自动识别的字段和产品类型。
+6. 按实际规格选择独立链接或父子变体，核对待回填的尺寸和重量，补齐必填参数与图片 URL，预览后导出。
 7. 在 Seller Central 上传导出的表格，并检查处理报告。软件生成文件不代表平台已接受或商品已上架。
 
 [完整操作手册与故障处理](docs/操作指南.md)
@@ -28,7 +37,7 @@
 ## 主要功能
 
 - 生成和编辑标题、五点、描述、搜索关键词，提供中文核对内容。
-- POD 按 SKU 批量扫描图片、分析主图和管理文案。
+- POD 按 SKU 扫描图片，支持主图识别、逐链接全图识别和同款共用规格。
 - 读取模板字段、必填提示、下拉选项，配置父子变体。
 - 导出前检查标题长度、搜索词 UTF-8 字节、SKU、父 SKU 和变体属性。
 - 默认中转在线模型目录同步，支持多种 AI 服务商。
@@ -40,11 +49,11 @@
 
 以下为同版本界面的实际截图，使用隔离的空配置和演示数据采集；未包含真实密钥或已激活卡密。
 
-### 主界面与 Listing 编辑
+### 左侧导航与 POD 识图
 
 ![主界面](docs/screenshots/01-main.png)
 
-### AI 设置与自助解绑入口
+### AI 与文案设置
 
 ![设置](docs/screenshots/02-settings.png)
 
@@ -52,9 +61,9 @@
 
 ![模板配置](docs/screenshots/03-template-export.png)
 
-### 型号、颜色与父子变体
+### 单个独立链接预览
 
-![变体配置](docs/screenshots/04-variants.png)
+![单个独立链接预览](docs/screenshots/04-variants.png)
 
 ## 反馈
 
@@ -62,15 +71,7 @@
 
 本工具为第三方工具，与 Amazon 官方无隶属关系。类目规则和条件必填以目标站点的最新模板及 Seller Central 处理结果为准。
 
-
-## 1.3.0 改进
-
-- 顶部六步流程导航；设置改为 AI 与文案、图片空间、版本与更新三组，支持键盘切换及焦点恢复。
-- 设置保存状态可见；API Key、图床密钥与 Cookie 不再以明文保留在浏览器缓存，保存功能由后端 DPAPI 处理。
-- 默认仅绑定本机地址，拒绝外部来源和非法 Host 请求。
-- 更新器区分正式/预览渠道，当前正式版不会被重复推荐，失败检查会撤销旧候选版本。
-- R2 上传按钮显示正确；导出校验失败释放工作簿，导出文件名精确到微秒。
-- 授权模块使用原生扩展编译，包内含第三方许可说明；不包含源码或 PyArmor 试用运行时。
+### 更新与图片空间
 
 ![版本与更新](docs/screenshots/05-updates.png)
 
