@@ -6,12 +6,20 @@
 
 ## 下载
 
-[下载 Windows EXE](https://github.com/wengdajie/AmazonListingTool/releases/download/v1.4.0/AmazonListingTool.exe) · [版本发布页](https://github.com/wengdajie/AmazonListingTool/releases/tag/v1.4.0)
+[下载 Windows EXE](https://github.com/wengdajie/AmazonListingTool/releases/download/v1.4.1/AmazonListingTool.exe) · [版本发布页](https://github.com/wengdajie/AmazonListingTool/releases/tag/v1.4.1)
 
-- 版本：1.4.0，构建日期 2026-12-16。
-- 1.4.0 正式版使用原生编译的授权模块，不包含 PyArmor 试用运行时。授权验证仍需有效卡密；公开下载不等于免费或永久授权。
+- 版本：1.4.1，构建日期 2026-12-23。
+- 1.4.1 正式版使用原生编译的授权模块，不包含 PyArmor 试用运行时。授权验证仍需有效卡密；公开下载不等于免费或永久授权。
 - 适用于 Windows 桌面环境；使用内置 WebView，需要 Microsoft Edge WebView2 Runtime。
-- EXE SHA-256：`749877BEB647FACFD662DFEFFCFEC1C684239C2ACFC7F35C2B21FE7DA0203B5F`。
+- EXE SHA-256：`19529216209C8AA4B38832CD6D5EFAD98C0F97801E292383B80ED2329CDF9E0B`。
+
+## 1.4.1 更新
+
+- **妙手图片回传**。优先选择公开图片地址，上传后不带登录信息读取图片头。若链接被拒绝或返回登录页面，会提示对应的 SKU 和文件名。
+- **Excel 图片回填**。上传链接优先于参数模板里的示例地址。附图序号留空时按顺序补齐最多 8 张附图，手动指定的序号仍然有效。导出后可核对写入的行数和链接数。
+- **界面布局**。压缩空表和参数列表的占用高度，编辑长备注时自动展开。调整 SKU 区域、图片空间设置和按钮对齐。
+
+若旧表中已有打不开的妙手链接，请更新工具后重新上传图片并导出。已保存的 Excel 不会自动修改。
 
 ## 1.4.0 更新
 
