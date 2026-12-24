@@ -6,12 +6,18 @@
 
 ## 下载
 
-[下载 Windows EXE](https://github.com/wengdajie/AmazonListingTool/releases/download/v1.4.1/AmazonListingTool.exe) · [版本发布页](https://github.com/wengdajie/AmazonListingTool/releases/tag/v1.4.1)
+[下载 Windows EXE](https://github.com/wengdajie/AmazonListingTool/releases/download/v1.4.2/AmazonListingTool.exe) · [版本发布页](https://github.com/wengdajie/AmazonListingTool/releases/tag/v1.4.2)
 
-- 版本：1.4.1，构建日期 2026-12-23。
-- 1.4.1 正式版使用原生编译的授权模块，不包含 PyArmor 试用运行时。授权验证仍需有效卡密；公开下载不等于免费或永久授权。
+- 版本：1.4.2，构建日期 2026-12-24。
+- 1.4.2 正式版使用原生编译的授权模块，不包含 PyArmor 试用运行时。授权验证仍需有效卡密；公开下载不等于免费或永久授权。
 - 适用于 Windows 桌面环境；使用内置 WebView，需要 Microsoft Edge WebView2 Runtime。
-- EXE SHA-256：`19529216209C8AA4B38832CD6D5EFAD98C0F97801E292383B80ED2329CDF9E0B`。
+- EXE SHA-256：`B6BF226E1464DFB547B2051F0952FF5EB6CDAEF9119B458952D4F6AC7173914A`。
+
+## 1.4.2 更新
+
+- 修复德国模板把颜色主题 `COLOR` 判为不支持的问题。导入模板或跨站点切换时，工具根据可选项匹配 `COLOR` 与 `FARBE`、`SIZE` 与 `GRÖSSE` 等等价代码。
+- 组合主题按完整的规格维度匹配，导出保留模板中的原文和顺序。若模板没有等价主题，工具会列出可选示例，不会擅自增加或删除规格。
+- 若模板提供主题列表，第 4 步只展示该模板的可选项。独立链接不提交变体主题。POD 合并设计使用颜色区分时也支持德语代码。
 
 ## 1.4.1 更新
 
