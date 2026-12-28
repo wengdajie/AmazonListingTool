@@ -6,12 +6,20 @@
 
 ## 下载
 
-[下载 Windows EXE](https://github.com/wengdajie/AmazonListingTool/releases/download/v1.4.2/AmazonListingTool.exe) · [版本发布页](https://github.com/wengdajie/AmazonListingTool/releases/tag/v1.4.2)
+[下载 Windows EXE](https://github.com/wengdajie/AmazonListingTool/releases/download/v1.4.3/AmazonListingTool.exe) · [版本发布页](https://github.com/wengdajie/AmazonListingTool/releases/tag/v1.4.3)
 
-- 版本：1.4.2，构建日期 2026-12-24。
-- 1.4.2 正式版使用原生编译的授权模块，不包含 PyArmor 试用运行时。授权验证仍需有效卡密；公开下载不等于免费或永久授权。
+- 版本：1.4.3，构建日期 2026-12-28。
+- 1.4.3 正式版使用原生编译的授权模块，不包含 PyArmor 试用运行时。授权验证仍需有效卡密；公开下载不等于免费或永久授权。
 - 适用于 Windows 桌面环境；使用内置 WebView，需要 Microsoft Edge WebView2 Runtime。
-- EXE SHA-256：`B6BF226E1464DFB547B2051F0952FF5EB6CDAEF9119B458952D4F6AC7173914A`。
+- EXE SHA-256：`0CDAA6ABFBE786B7689A854FC3281D9D5407323F209C2810FA8A46EEFDF54A49`。
+
+## 1.4.3 更新
+
+- 13 个类目组使用不同的买家问题引导文案。可以选填目标搜索词，检查重复卖点和搜索词字节数。
+- 规格表可只填尺码或颜色，也能逐行保留实际在售的尺码与颜色组合。子体标题可自动带入尺码。
+- 统一预览和导出对模板表头、数据起始行的识别，避免把样表商品内容当作下拉选项。
+- POD 可按颜色子文件夹绑定主图、附图和色卡图。合并父体时可用模板支持的另一项属性区分图案。
+- 395 个内置类目代码均通过通用模拟模板的预览、写入和回读检查。实测工作簿覆盖手机壳和烟盒，其他类目的变体主题、必填项和上架结果请以实际模板及平台处理报告为准。
 
 ## 1.4.2 更新
 
