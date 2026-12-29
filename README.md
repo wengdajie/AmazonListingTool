@@ -6,12 +6,19 @@
 
 ## 下载
 
-[下载 Windows EXE](https://github.com/wengdajie/AmazonListingTool/releases/download/v1.4.3/AmazonListingTool.exe) · [版本发布页](https://github.com/wengdajie/AmazonListingTool/releases/tag/v1.4.3)
+[下载 Windows EXE](https://github.com/wengdajie/AmazonListingTool/releases/download/v1.4.6/AmazonListingTool.exe) · [版本发布页](https://github.com/wengdajie/AmazonListingTool/releases/tag/v1.4.6)
 
-- 版本：1.4.3，构建日期 2026-12-28。
-- 1.4.3 正式版使用原生编译的授权模块，不包含 PyArmor 试用运行时。授权验证仍需有效卡密；公开下载不等于免费或永久授权。
+- 版本：1.4.6，构建日期 2026-12-29。
+- 1.4.6 正式版使用原生编译的授权模块，不包含 PyArmor 试用运行时。授权验证仍需有效卡密；公开下载不等于免费或永久授权。
 - 适用于 Windows 桌面环境；使用内置 WebView，需要 Microsoft Edge WebView2 Runtime。
-- EXE SHA-256：`0CDAA6ABFBE786B7689A854FC3281D9D5407323F209C2810FA8A46EEFDF54A49`。
+- EXE SHA-256：`F5221B3DF1F152B8ECFDE8932283F0B66409C0AC901056136EDF8F0CCA11036F`。
+
+## 1.4.6 更新
+
+- 修复 POD 多图案共用型号表时误报缺少设计 SKU 的问题。普通型号表可以直接导入，无需为每个图案重复填写型号。
+- 第 4 步新增「仅导入型号」，保留已设置的颜色和图片序号。
+- 修复尺寸列与型号代码相同时，生成的 SKU 重复拼接型号代码的问题。
+- 保留逐行指定的型号与颜色配对。多个图案共用一张含指定卖家 SKU 的表时，请填写对应的设计 SKU，避免把同一个卖家 SKU 分配给多个图案。
 
 ## 1.4.3 更新
 
